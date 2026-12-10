@@ -1,13 +1,13 @@
-# Exno:1
+# Exp. no. - 1
 Data Cleaning Process
 
-# AIM
+# Aim :
 To read the given data and perform data cleaning and save the cleaned data to a file.
 
-# Explanation
+# Explanation :
 Data cleaning is the process of preparing data for analysis by removing or modifying data that is incorrect ,incompleted , irrelevant , duplicated or improperly formatted. Data cleaning is not simply about erasing data ,but rather finding a way to maximize datasets accuracy without necessarily deleting the information.
 
-# Algorithm
+# Algorithm :
 STEP 1: Read the given Data
 
 STEP 2: Get the information about the data
@@ -346,6 +346,7 @@ if len(num.columns) >= 2:
 print("DATA CLEANING COMPLETED SUCCESSFULLY")
 ```
 <img width="1069" height="336" alt="Screenshot 2026-11-03 154649" src="https://github.com/user-attachments/assets/c8739c9c-ce7b-4a16-92b7-d2a8c0dfd350" />
+
 # Result :
 Thus, the five datasets (Data_set, Heights, Iris, Loan_data, and SAMPLEIDS) were successfully analyzed and cleaned using Python Pandas and NumPy. Missing values were handled using different imputation methods, and outliers were detected and removed using IQR and Z-Score methods. Boxplots and scatterplots were used for data visualization. The cleaned datasets were successfully saved as CSV files.
     
